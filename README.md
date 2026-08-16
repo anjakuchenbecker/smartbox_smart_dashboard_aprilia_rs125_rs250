@@ -19,9 +19,10 @@ Concepts about my self build "Smartbox" | Smart Dashboard which replaces the old
 - High Level Overview
 - Outlook Part 2
 
-Presentation:[https://github.com/anjakuchenbecker/smartbox_smart_dashboard_aprilia_rs125_rs250/blob/main/Presentation_Video_1_General_Introduction_Smartbox_public.pdf](Presentation Part 1)
-
-Youtube: [https://www.youtube.com/watch?v=26fEwxufHlA&list=PLNJk0Ec1lpK8&index=2](Youtube Video Part 1)
+refer to 
+(Presentation Part 1)[https://github.com/anjakuchenbecker/smartbox_smart_dashboard_aprilia_rs125_rs250/blob/main/Presentation_Video_1_General_Introduction_Smartbox_public.pdf]
+and
+(Youtube Video Part 1)[https://www.youtube.com/watch?v=26fEwxufHlA&list=PLNJk0Ec1lpK8&index=2])
 
 
 ## Part 2 - Technical Solution Hardware
