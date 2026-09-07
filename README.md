@@ -12,7 +12,7 @@ This project transforms the old cockpit into a modern Dashboard and performs det
 ![Cockpit before](img/Smartbox_Smart_Dashboard_Cockpit_after_3.png)
 
 
-## Part 1 - General Introduction
+## 📌 Part 1 - General Introduction
 - Cockpit before
 - Cockpit after
 - System build process
@@ -22,12 +22,12 @@ This project transforms the old cockpit into a modern Dashboard and performs det
 - Outlook Part 2
 
 refer to 
-[Presentation Part 1](https://github.com/anjakuchenbecker/smartbox_smart_dashboard_aprilia_rs125_rs250/blob/main/Presentation_Video_1_General_Introduction_Smartbox_public.pdf)
+📒 [Presentation Part 1](https://github.com/anjakuchenbecker/smartbox_smart_dashboard_aprilia_rs125_rs250/blob/main/Presentation_Video_1_General_Introduction_Smartbox_public.pdf)
 and
-[Youtube Video Part 1](https://www.youtube.com/watch?v=26fEwxufHlA&list=PLNJk0Ec1lpK8&index=2)
+📺 [Youtube Video Part 1](https://www.youtube.com/watch?v=26fEwxufHlA&list=PLNJk0Ec1lpK8&index=2)
 
 
-## Part 2 - Technical Solution Hardware
+## 📌 Part 2 - Technical Solution Hardware
 - High Level System Overview -> Existing Components
 - High Level System Overview -> New Components
 - Architecture / Components -> "Smartbox" Head Unit
@@ -35,10 +35,10 @@ and
 - Outlook Part 3
 
 refer to 
-[Presentation Part 2](https://github.com/anjakuchenbecker/smartbox_smart_dashboard_aprilia_rs125_rs250/blob/main/Presentation_Video_2_Technical_Solution_Smartbox_Hardware_public.pdf)
+📒 [Presentation Part 2](https://github.com/anjakuchenbecker/smartbox_smart_dashboard_aprilia_rs125_rs250/blob/main/Presentation_Video_2_Technical_Solution_Smartbox_Hardware_public.pdf)
 and
-[Youtube Video Part 2](https://www.youtube.com/watch?v=bQAMclxV_aY&list=PLNJk0Ec1lpK8&index=1)
+📺 [Youtube Video Part 2](https://www.youtube.com/watch?v=bQAMclxV_aY&list=PLNJk0Ec1lpK8&index=1)
 
 
-## Part 3 - Technical Solution Software & Sensors
+## 📌 Part 3 - Technical Solution Software & Sensors
 Upcoming, stay tuned.
