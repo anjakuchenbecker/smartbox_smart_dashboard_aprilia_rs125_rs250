@@ -28,4 +28,17 @@ and
 
 
 ## Part 2 - Technical Solution Hardware
+- High Level System Overview -> Existing Components
+- High Level System Overview -> New Components
+- Architecture / Components -> "Smartbox" Head Unit
+- Architecture / Components -> "Smartbox" Backend (only hardware)
+- Outlook Part 3
+
+refer to 
+[Presentation Part 2](https://github.com/anjakuchenbecker/smartbox_smart_dashboard_aprilia_rs125_rs250/blob/main/Presentation_Video_2_Technical_Solution_Smartbox_Hardware_public.pdf)
+and
+[Youtube Video Part 2](https://www.youtube.com/watch?v=bQAMclxV_aY&list=PLNJk0Ec1lpK8&index=1)
+
+
+## Part 3 - Technical Solution Software & Sensors
 Upcoming, stay tuned.
